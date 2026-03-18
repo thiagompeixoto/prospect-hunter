@@ -1,0 +1,12 @@
+{
+  "instagram_dm": {
+    "name": "Instagram DM",
+    "maxChars": 300,
+    "prompt": "Gere uma mensagem curta e informal de prospecção para Instagram DM. Destinatário: {{name}}, que trabalha com {{sector}}. Bio: {{bio}}. A mensagem deve ser amigável, gerar curiosidade sobre automação de processos, e ter no máximo 300 caracteres. NÃO inclua emojis excessivos. Escreva em português brasileiro."
+  },
+  "linkedin_inmail": {
+    "name": "LinkedIn InMail",
+    "maxChars": 500,
+    "prompt": "Gere uma mensagem profissional de prospecção para LinkedIn InMail. Destinatário: {{name}}, {{role}} na {{company}}, setor {{sector}}. A mensagem deve ser profissional, mencionar um desafio comum do setor, e propor uma conversa sobre otimização de processos. Máximo 500 caracteres. Escreva em português brasileiro."
+  }
+}

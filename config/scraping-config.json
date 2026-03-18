@@ -1,0 +1,18 @@
+{
+  "instagram": {
+    "actorId": "apify/instagram-profile-scraper",
+    "defaultInput": {
+      "searchQuery": "",
+      "maxResults": 50,
+      "minFollowers": 1000,
+      "maxFollowers": 100000
+    }
+  },
+  "linkedin": {
+    "actorId": "anchor/linkedin-profile-scraper",
+    "defaultInput": {
+      "searchQuery": "",
+      "maxResults": 50
+    }
+  }
+}
